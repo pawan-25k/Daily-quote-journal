@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motivational Journal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header with Daily Quote -->
+        <header class="header">
+            <h1>✨ My Motivational Journal</h1>
+            <div class="quote-container">
+                <p class="quote-text" id="quoteText">Loading quote...</p>
+                <p class="quote-author" id="quoteAuthor"></p>
+            </div>
+        </header>
+
+        <!-- New Entry Form -->
+        <section class="new-entry-section">
+            <h2 id="formTitle">Write New Entry</h2>
+            <form id="entryForm">
+                <input 
+                    type="text" 
+                    id="entryTitle" 
+                    placeholder="Entry Title" 
+                    required
+                    maxlength="100"
+                >
+                <textarea 
+                    id="entryContent" 
+                    placeholder="What's on your mind today?" 
+                    required
+                    rows="6"
+                ></textarea>
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-primary" id="submitBtn">
+                        Save Entry
+                    </button>
+                    <button type="button" class="btn btn-secondary" id="cancelBtn" style="display: none;">
+                        Cancel
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Entries List -->
+        <section class="entries-section">
+            <h2>My Entries</h2>
+            <div id="entriesList" class="entries-list">
+                <p class="no-entries">No entries yet. Start writing!</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
